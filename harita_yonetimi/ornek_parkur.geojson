@@ -1,0 +1,25 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "name": "Baslangic_Noktasi" },
+      "geometry": { "type": "Point", "coordinates": [32.4932, 37.8746] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Durak_1" },
+      "geometry": { "type": "Point", "coordinates": [32.4935, 37.8749] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tunel_Giris" },
+      "geometry": { "type": "Point", "coordinates": [32.4931, 37.8752] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Park_Alani" },
+      "geometry": { "type": "Point", "coordinates": [32.4940, 37.8755] }
+    }
+  ]
+}
