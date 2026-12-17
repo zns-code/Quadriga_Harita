@@ -3,23 +3,43 @@
   "features": [
     {
       "type": "Feature",
-      "properties": { "name": "Baslangic_Noktasi" },
+      "properties": { "name": "Baslangic_Noktasi", "tip": "baslangic" },
       "geometry": { "type": "Point", "coordinates": [32.4932, 37.8746] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Durak_1" },
-      "geometry": { "type": "Point", "coordinates": [32.4935, 37.8749] }
+      "properties": { "name": "Durak_1_Alt", "tip": "durak" },
+      "geometry": { "type": "Point", "coordinates": [32.4934, 37.8745] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Tunel_Giris" },
-      "geometry": { "type": "Point", "coordinates": [32.4931, 37.8752] }
+      "properties": { "name": "Durak_2_Sol", "tip": "durak" },
+      "geometry": { "type": "Point", "coordinates": [32.4930, 37.8748] }
     },
     {
       "type": "Feature",
-      "properties": { "name": "Park_Alani" },
-      "geometry": { "type": "Point", "coordinates": [32.4940, 37.8755] }
+      "properties": { "name": "Tunel_Giris", "tip": "tunel_baslangic" },
+      "geometry": { "type": "Point", "coordinates": [32.4931, 37.8750] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Tunel_Cikis", "tip": "tunel_bitis" },
+      "geometry": { "type": "Point", "coordinates": [32.4931, 37.8753] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Donel_Kavsak", "tip": "kavsak" },
+      "geometry": { "type": "Point", "coordinates": [32.4935, 37.8748] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Durak_3_Orta", "tip": "durak" },
+      "geometry": { "type": "Point", "coordinates": [32.4936, 37.8751] }
+    },
+    {
+      "type": "Feature",
+      "properties": { "name": "Park_Alani", "tip": "park" },
+      "geometry": { "type": "Point", "coordinates": [32.4941, 37.8754] }
     }
   ]
 }
