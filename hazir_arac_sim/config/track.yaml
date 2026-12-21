@@ -1,0 +1,132 @@
+world:
+  name: hazir_arac_track
+  width: 128.0
+  height: 96.0
+  road_width: 7.0
+  lane_width: 3.5
+  edge_line_width: 0.15
+  dash_length: 1.5
+  dash_gap: 1.5
+  curb_height: 0.25
+  tile_grid: [4, 3]
+  tile_resolution_cm_px: 2.0
+
+mission:
+  BN:
+    x: 42.0
+    y: 8.25
+    yaw: 0.0
+    label: "BN (Baslangic)"
+  YA:
+    x: 72.0
+    y: 80.9
+    yaw: 0.0
+    stop_id: stop_ya
+    label: "YA (Yolcu Alma)"
+  YB:
+    x: 112.9
+    y: 24.0
+    yaw: -1.5708
+    stop_id: stop_yb
+    label: "YB (Yolcu Birakma)"
+  DN:
+    x: 96.0
+    y: 25.0
+    yaw: -1.5708
+    label: "DN (Bitis / Otopark)"
+
+roads:
+  - {id: west_outer,    p1: [10.0, 56.0],  p2: [10.0, 38.0],  role: outer}
+  - {id: sw_slanted,    p1: [10.0, 38.0],  p2: [32.0, 10.0],  role: outer}
+  - {id: south_outer,   p1: [32.0, 10.0],  p2: [118.0, 10.0], role: outer}
+  - {id: east_outer,    p1: [118.0, 10.0], p2: [118.0, 86.0], role: outer}
+  - {id: north_outer,   p1: [118.0, 86.0], p2: [40.0, 86.0],  role: outer}
+  - {id: cross_mid,     p1: [10.0, 38.0],  p2: [118.0, 38.0], role: inner}
+  - {id: spine_vert,    p1: [54.0, 10.0],  p2: [54.0, 86.0],  role: inner}
+  - {id: rb_north_arm,  p1: [90.0, 70.0],  p2: [90.0, 86.0],  role: inner}
+  - {id: rb_south_arm,  p1: [90.0, 54.0],  p2: [90.0, 38.0],  role: inner}
+  - {id: rb_east_arm,   p1: [98.0, 62.0],  p2: [118.0, 62.0], role: inner}
+  - {id: rb_west_arm,   p1: [82.0, 62.0],  p2: [54.0, 62.0],  role: inner}
+  - {id: closed_stub,   p1: [54.0, 62.0],  p2: [36.0, 62.0],  role: closed}
+  - {id: parking_entry, p1: [102.0, 38.0], p2: [102.0, 30.0], role: access}
+
+arcs:
+  - id: nw_curve
+    cx: 40.0
+    cy: 56.0
+    radius: 30.0
+    start_deg: 90.0
+    end_deg: 180.0
+
+tunnel:
+  id: nw_tunnel
+  arc_id: nw_curve
+  start_deg: 115.0
+  end_deg: 160.0
+  inner_height: 5.0
+  wall_thickness: 0.45
+
+roundabout:
+  id: ne_roundabout
+  cx: 90.0
+  cy: 62.0
+  ring_radius: 8.0
+  island_radius: 4.5
+
+junctions:
+  - {id: j_west_mid,   x: 10.0,  y: 38.0, clear_radius: 7.5}
+  - {id: j_sw_corner,  x: 32.0,  y: 10.0, clear_radius: 5.2}
+  - {id: j_se_corner,  x: 118.0, y: 10.0, clear_radius: 4.8}
+  - {id: j_ne_corner,  x: 118.0, y: 86.0, clear_radius: 4.8}
+  - {id: j_spine_s,    x: 54.0,  y: 10.0, clear_radius: 4.5}
+  - {id: j_main_4way,  x: 54.0,  y: 38.0, clear_radius: 5.0}
+  - {id: j_spine_mid,  x: 54.0,  y: 62.0, clear_radius: 4.5}
+  - {id: j_spine_n,    x: 54.0,  y: 86.0, clear_radius: 4.5}
+  - {id: j_rb_s,       x: 90.0,  y: 38.0, clear_radius: 4.5}
+  - {id: j_rb_n,       x: 90.0,  y: 86.0, clear_radius: 4.5}
+  - {id: j_rb_e,       x: 118.0, y: 62.0, clear_radius: 4.5}
+  - {id: j_cross_e,    x: 118.0, y: 38.0, clear_radius: 4.5}
+  - {id: j_park_entry, x: 102.0, y: 38.0, clear_radius: 4.2}
+
+bus_stops:
+  - {id: stop_ya,    label: "Durak 1 (YA)", cx: 72.0,  cy: 80.9, orientation: horizontal, bay_len: 12.0, bay_depth: 3.2, side: south}
+  - {id: stop_yb,    label: "Durak 2 (YB)", cx: 112.9, cy: 24.0, orientation: vertical,   bay_len: 11.0, bay_depth: 3.2, side: west}
+  - {id: stop_spare, label: "Durak 3",      cx: 32.0,  cy: 32.9, orientation: horizontal, bay_len: 12.0, bay_depth: 3.2, side: south}
+
+crosswalk:
+  id: main_crosswalk
+  x: 72.0
+  y: 38.0
+  width: 3.2
+
+closed_road:
+  road_id: closed_stub
+  barrier_x: 44.0
+  barrier_y: 62.0
+
+parking:
+  seed: 42
+  min_free: 2
+  min_forbidden: 2
+  x_min: 84.0
+  x_max: 108.0
+  y_min: 16.0
+  y_max: 30.0
+  spot_count: 6
+  spot_width: 3.1
+  spot_depth: 5.2
+  spot_spacing: 3.5
+  spot_start_x: 85.7
+  spot_y: 16.3
+  entrance_x: 102.0
+
+traffic_lights:
+  - {id: tl_main,      type: 4way,       x: 54.0, y: 38.0, green_s: 15.0, yellow_s: 3.0}
+  - {id: tl_crosswalk, type: pedestrian, x: 72.0, y: 38.0, green_s: 15.0, yellow_s: 3.0}
+  - {id: tl_north,     type: 3way,       x: 54.0, y: 86.0, green_s: 15.0, yellow_s: 3.0}
+
+perimeter_barrier:
+  height: 0.81
+  thickness: 0.55
+  offset_from_road_center: 5.5
+  segment_length: 2.0

@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>hazir_arac_sim</name>
+  <version>0.1.0</version>
+  <description>TEKNOFEST Robotaksi ozgun Gazebo 11 simulasyon haritasi</description>
+  <maintainer email="ekip@example.com">Hazir Arac Ekibi</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <depend>rospy</depend>
+  <depend>std_msgs</depend>
+  <depend>gazebo_ros</depend>
+  <depend>gazebo_msgs</depend>
+
+  <export>
+    <gazebo_ros gazebo_model_path="${prefix}/models"/>
+  </export>
+</package>

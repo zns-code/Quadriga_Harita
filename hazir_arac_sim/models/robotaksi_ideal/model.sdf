@@ -1,0 +1,309 @@
+<?xml version="1.0"?>
+<sdf version="1.6">
+  <model name="robotaksi_ideal">
+    <static>false</static>
+    <self_collide>0</self_collide>
+
+    <link name="base_link">
+      <pose>0 0 0 0 0 0</pose>
+      <inertial>
+        <pose>-0.05 0 0.38 0 0 0</pose>
+        <mass>220.0</mass>
+        <inertia>
+          <ixx>39.45</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>146.16</iyy>
+          <iyz>0</iyz>
+          <izz>170.59</izz>
+        </inertia>
+      </inertial>
+
+      <collision name="chassis_core_col">
+        <pose>0 0 0.50 0 0 0</pose>
+        <geometry><box><size>2.76 1.32 0.64</size></box></geometry>
+      </collision>
+
+      <collision name="front_bumper_col">
+        <pose>1.32 0 0.46 0 0 0</pose>
+        <geometry><box><size>0.20 1.76 0.60</size></box></geometry>
+      </collision>
+
+      <collision name="rear_bumper_col">
+        <pose>-1.32 0 0.46 0 0 0</pose>
+        <geometry><box><size>0.20 1.76 0.60</size></box></geometry>
+      </collision>
+
+      <collision name="cabin_col">
+        <pose>-0.10 0 1.11 0 0 0</pose>
+        <geometry><box><size>1.40 1.38 0.58</size></box></geometry>
+      </collision>
+
+      <visual name="lower_body_vis">
+        <pose>0 0 0.50 0 0 0</pose>
+        <geometry><box><size>2.82 1.62 0.62</size></box></geometry>
+        <material>
+          <ambient>0.92 0.94 0.96 1</ambient>
+          <diffuse>0.92 0.94 0.96 1</diffuse>
+          <specular>0.3 0.3 0.3 1</specular>
+        </material>
+      </visual>
+
+      <visual name="front_bumper_vis">
+        <pose>1.41 0 0.36 0 0 0</pose>
+        <geometry><box><size>0.08 1.68 0.36</size></box></geometry>
+        <material>
+          <ambient>0.12 0.14 0.16 1</ambient>
+          <diffuse>0.12 0.14 0.16 1</diffuse>
+        </material>
+      </visual>
+
+      <visual name="rear_bumper_vis">
+        <pose>-1.41 0 0.36 0 0 0</pose>
+        <geometry><box><size>0.08 1.68 0.36</size></box></geometry>
+        <material>
+          <ambient>0.12 0.14 0.16 1</ambient>
+          <diffuse>0.12 0.14 0.16 1</diffuse>
+        </material>
+      </visual>
+
+      <visual name="cabin_vis">
+        <pose>-0.10 0 1.11 0 0 0</pose>
+        <geometry><box><size>1.46 1.44 0.58</size></box></geometry>
+        <material>
+          <ambient>0.15 0.22 0.30 1</ambient>
+          <diffuse>0.18 0.27 0.38 1</diffuse>
+        </material>
+      </visual>
+
+      <visual name="headlight_left_vis">
+        <pose>1.43 0.58 0.62 0 0 0</pose>
+        <geometry><box><size>0.05 0.28 0.12</size></box></geometry>
+        <material><ambient>1 1 0.85 1</ambient><diffuse>1 1 0.85 1</diffuse></material>
+      </visual>
+
+      <visual name="headlight_right_vis">
+        <pose>1.43 -0.58 0.62 0 0 0</pose>
+        <geometry><box><size>0.05 0.28 0.12</size></box></geometry>
+        <material><ambient>1 1 0.85 1</ambient><diffuse>1 1 0.85 1</diffuse></material>
+      </visual>
+
+      <visual name="taillight_left_vis">
+        <pose>-1.43 0.58 0.62 0 0 0</pose>
+        <geometry><box><size>0.05 0.28 0.12</size></box></geometry>
+        <material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse></material>
+      </visual>
+
+      <visual name="taillight_right_vis">
+        <pose>-1.43 -0.58 0.62 0 0 0</pose>
+        <geometry><box><size>0.05 0.28 0.12</size></box></geometry>
+        <material><ambient>0.9 0.1 0.1 1</ambient><diffuse>0.9 0.1 0.1 1</diffuse></material>
+      </visual>
+
+      <visual name="front_left_wheel_vis">
+        <pose>0.90 0.78 0.28 1.5707963 0 0</pose>
+        <geometry><cylinder><radius>0.28</radius><length>0.20</length></cylinder></geometry>
+        <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material>
+      </visual>
+
+      <visual name="front_right_wheel_vis">
+        <pose>0.90 -0.78 0.28 1.5707963 0 0</pose>
+        <geometry><cylinder><radius>0.28</radius><length>0.20</length></cylinder></geometry>
+        <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material>
+      </visual>
+
+      <visual name="camera_box_vis">
+        <pose>0.68 0 1.36 0 0 0</pose>
+        <geometry><box><size>0.10 0.16 0.08</size></box></geometry>
+        <material><ambient>0.08 0.08 0.08 1</ambient><diffuse>0.08 0.08 0.08 1</diffuse></material>
+      </visual>
+
+      <visual name="lidar_box_vis">
+        <pose>1.48 0 0.56 0 0 0</pose>
+        <geometry><cylinder><radius>0.06</radius><length>0.09</length></cylinder></geometry>
+        <material><ambient>0.05 0.45 0.85 1</ambient><diffuse>0.05 0.45 0.85 1</diffuse></material>
+      </visual>
+
+      <sensor name="front_camera" type="camera">
+        <pose>0.74 0 1.36 0 0.05 0</pose>
+        <always_on>true</always_on>
+        <update_rate>15</update_rate>
+        <visualize>false</visualize>
+        <camera>
+          <horizontal_fov>1.3962634</horizontal_fov>
+          <image>
+            <width>640</width>
+            <height>480</height>
+            <format>R8G8B8</format>
+          </image>
+          <clip>
+            <near>0.15</near>
+            <far>150</far>
+          </clip>
+        </camera>
+        <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
+          <alwaysOn>true</alwaysOn>
+          <updateRate>15.0</updateRate>
+          <cameraName>camera</cameraName>
+          <imageTopicName>image_raw</imageTopicName>
+          <cameraInfoTopicName>camera_info</cameraInfoTopicName>
+          <frameName>camera_link</frameName>
+        </plugin>
+      </sensor>
+
+      <sensor name="front_lidar" type="ray">
+        <pose>1.48 0 0.56 0 0 0</pose>
+        <always_on>true</always_on>
+        <update_rate>10</update_rate>
+        <visualize>false</visualize>
+        <ray>
+          <scan>
+            <horizontal>
+              <samples>360</samples>
+              <resolution>1</resolution>
+              <min_angle>-1.5707963</min_angle>
+              <max_angle>1.5707963</max_angle>
+            </horizontal>
+          </scan>
+          <range>
+            <min>0.20</min>
+            <max>40.0</max>
+            <resolution>0.02</resolution>
+          </range>
+          <noise>
+            <type>gaussian</type>
+            <mean>0.0</mean>
+            <stddev>0.01</stddev>
+          </noise>
+        </ray>
+        <plugin name="lidar_controller" filename="libgazebo_ros_laser.so">
+          <topicName>/scan</topicName>
+          <frameName>lidar_link</frameName>
+        </plugin>
+      </sensor>
+    </link>
+
+    <link name="rear_left_wheel">
+      <pose>-0.85 0.78 0.28 0 0 0</pose>
+      <inertial>
+        <mass>12.0</mass>
+        <inertia>
+          <ixx>0.275</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.470</iyy>
+          <iyz>0</iyz>
+          <izz>0.275</izz>
+        </inertia>
+      </inertial>
+      <collision name="rear_left_wheel_col">
+        <pose>0 0 0 1.5707963 0 0</pose>
+        <geometry><cylinder><radius>0.28</radius><length>0.20</length></cylinder></geometry>
+        <surface>
+          <friction><ode><mu>1.2</mu><mu2>1.2</mu2></ode></friction>
+        </surface>
+      </collision>
+      <visual name="rear_left_wheel_vis">
+        <pose>0 0 0 1.5707963 0 0</pose>
+        <geometry><cylinder><radius>0.28</radius><length>0.20</length></cylinder></geometry>
+        <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material>
+      </visual>
+    </link>
+
+    <link name="rear_right_wheel">
+      <pose>-0.85 -0.78 0.28 0 0 0</pose>
+      <inertial>
+        <mass>12.0</mass>
+        <inertia>
+          <ixx>0.275</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.470</iyy>
+          <iyz>0</iyz>
+          <izz>0.275</izz>
+        </inertia>
+      </inertial>
+      <collision name="rear_right_wheel_col">
+        <pose>0 0 0 1.5707963 0 0</pose>
+        <geometry><cylinder><radius>0.28</radius><length>0.20</length></cylinder></geometry>
+        <surface>
+          <friction><ode><mu>1.2</mu><mu2>1.2</mu2></ode></friction>
+        </surface>
+      </collision>
+      <visual name="rear_right_wheel_vis">
+        <pose>0 0 0 1.5707963 0 0</pose>
+        <geometry><cylinder><radius>0.28</radius><length>0.20</length></cylinder></geometry>
+        <material><ambient>0.1 0.1 0.1 1</ambient><diffuse>0.1 0.1 0.1 1</diffuse></material>
+      </visual>
+    </link>
+
+    <link name="front_caster">
+      <pose>0.95 0 0.14 0 0 0</pose>
+      <inertial>
+        <mass>4.0</mass>
+        <inertia>
+          <ixx>0.0314</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.0314</iyy>
+          <iyz>0</iyz>
+          <izz>0.0314</izz>
+        </inertia>
+      </inertial>
+      <collision name="front_caster_col">
+        <geometry><sphere><radius>0.14</radius></sphere></geometry>
+        <surface>
+          <friction><ode><mu>0.001</mu><mu2>0.001</mu2></ode></friction>
+        </surface>
+      </collision>
+    </link>
+
+    <joint name="rear_left_wheel_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>rear_left_wheel</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-1e16</lower>
+          <upper>1e16</upper>
+        </limit>
+      </axis>
+    </joint>
+
+    <joint name="rear_right_wheel_joint" type="revolute">
+      <parent>base_link</parent>
+      <child>rear_right_wheel</child>
+      <axis>
+        <xyz>0 1 0</xyz>
+        <limit>
+          <lower>-1e16</lower>
+          <upper>1e16</upper>
+        </limit>
+      </axis>
+    </joint>
+
+    <joint name="front_caster_joint" type="fixed">
+      <parent>base_link</parent>
+      <child>front_caster</child>
+    </joint>
+
+    <plugin name="diff_drive_controller" filename="libgazebo_ros_diff_drive.so">
+      <updateRate>30</updateRate>
+      <leftJoint>rear_left_wheel_joint</leftJoint>
+      <rightJoint>rear_right_wheel_joint</rightJoint>
+      <wheelSeparation>1.56</wheelSeparation>
+      <wheelDiameter>0.56</wheelDiameter>
+      <wheelAcceleration>1.8</wheelAcceleration>
+      <wheelTorque>180</wheelTorque>
+      <commandTopic>cmd_vel</commandTopic>
+      <odometryTopic>odom</odometryTopic>
+      <odometryFrame>odom</odometryFrame>
+      <robotBaseFrame>base_link</robotBaseFrame>
+      <publishOdomTF>true</publishOdomTF>
+      <publishWheelTF>false</publishWheelTF>
+      <publishWheelJointState>false</publishWheelJointState>
+      <legacyMode>false</legacyMode>
+      <odometrySource>world</odometrySource>
+    </plugin>
+  </model>
+</sdf>

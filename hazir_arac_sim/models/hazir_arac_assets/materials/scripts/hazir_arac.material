@@ -1,0 +1,417 @@
+material HazirArac/Tile_0_0
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_0_0.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_1_0
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_1_0.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_2_0
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_2_0.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_3_0
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_3_0.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_0_1
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_0_1.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_1_1
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_1_1.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_2_1
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_2_1.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_3_1
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_3_1.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_0_2
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_0_2.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_1_2
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_1_2.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_2_2
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_2_2.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Tile_3_2
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.85 0.85 0.85 1.0
+      diffuse 0.90 0.90 0.90 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture tile_3_2.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_dur
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_dur.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_girilmez
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_girilmez.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_saga_donulmez
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_saga_donulmez.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_sola_donulmez
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_sola_donulmez.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_ileri_mecburi
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_ileri_mecburi.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_donel_kavsak
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_donel_kavsak.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_yaya_gecidi
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_yaya_gecidi.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_durak
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_durak.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_park
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_park.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
+
+material HazirArac/Sign_park_yasak
+{
+  technique
+  {
+    pass
+    {
+      ambient 0.95 0.95 0.95 1.0
+      diffuse 0.95 0.95 0.95 1.0
+      specular 0.05 0.05 0.05 1.0 5.0
+      texture_unit
+      {
+        texture sign_park_yasak.png
+        filtering trilinear
+        tex_address_mode clamp
+      }
+    }
+  }
+}
